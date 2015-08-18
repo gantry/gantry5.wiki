@@ -22,13 +22,16 @@ Features and enhancements that are going to be Gantry specific and will apply to
 
 * **Overrides**: Although Gantry 5 does a fine job at allowing to override pretty much everything, we are still missing some portions that need to be addressed. For instance the `admin` and `gantry` folders ([#263](https://github.com/gantry/gantry5/issues/263)).
 
+* **Accessibility**: We want to improve accessibility for Gantry 5 as much as possible. We already started optimizing the admin and we will continue with it. Thanks to RocketTheme user Wesley Derbyshire we have a good list of areas we can focus our attention on
+([#713](https://github.com/gantry/gantry5/issues/713)).
+
 * **Demo**: We feel like presenting a demo of just Hydrogen is not going to ever give justice to Gantry 5 as a whole. For this reason we have plans to create a Demo where anyone can log into the admin and have each their own session, allowing anyone to basically play around without anyone else interfering.  
 
 ## Joomla
 Nothing specific yet.
 
 ## Wordpress
-Nothing specific yet, except for the first release. :shipit: 
+Nothing specific yet. 
 
 
 ***
