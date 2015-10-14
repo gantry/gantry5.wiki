@@ -12,6 +12,8 @@ Features and enhancements that are going to be Gantry specific and will apply to
 
 * **Page Settings**: We have discussed to add a new dedicated `Page Settings` section in admin where anything that is going to be global can be adjusted. For example, adding metadata to the `<head>`, loading CSS/JS, global Atoms, anything that is going to be generic for the site will be available in here ([#359](https://github.com/gantry/gantry5/issues/359))
 
+* **Sections Layout**: Each Section can already be set to either display as **Fullwidth** or **Boxed**. After many requests we agree that **Fullwidth** can be misleading and we need 2 types of Fullwidth: one where the content is boxed in the grid and one where the content is flushed to the edges. These two new additions will help expand even more the designs and templating with Gantry ([#747](https://github.com/gantry/gantry5/issues/747)).
+
 * **Layout Enhancements**: We do plan to enhance the way sections gets rendered, providing more flexibility in the output, as well as better support for nested sections ([#548](https://github.com/gantry/gantry5/issues/548)).
 
 * **Import/Export** is something we have planned to have in Gantry 5 since the very beginning. We would like to be able to easily export and import, in a modular way, anything specific to a template: Custom folder, Particles settings, Layouts, etc. ([#218](https://github.com/gantry/gantry5/issues/218), [#339](https://github.com/gantry/gantry5/issues/339))
