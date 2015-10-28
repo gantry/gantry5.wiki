@@ -12,9 +12,9 @@ Features and enhancements that are going to be Gantry specific and will apply to
 
 * ~~**Page Settings**: We have discussed to add a new dedicated `Page Settings` section in admin where anything that is going to be global can be adjusted. For example, adding metadata to the `<head>`, loading CSS/JS, global Atoms, anything that is going to be generic for the site will be available in here ([#359](https://github.com/gantry/gantry5/issues/359))~~ [Implemented with v5.2.0]
 
-* **Sections Layout**: Each Section can already be set to either display as **Fullwidth** or **Boxed**. After many requests we agree that **Fullwidth** can be misleading and we need 2 types of Fullwidth: one where the content is boxed in the grid and one where the content is flushed to the edges. These two new additions will help expand even more the designs and templating with Gantry ([#747](https://github.com/gantry/gantry5/issues/747)).
+* ~~**Sections Layout**: Each Section can already be set to either display as **Fullwidth** or **Boxed**. After many requests we agree that **Fullwidth** can be misleading and we need 2 types of Fullwidth: one where the content is boxed in the grid and one where the content is flushed to the edges. These two new additions will help expand even more the designs and templating with Gantry ([#747](https://github.com/gantry/gantry5/issues/747)).~~ [Implemented with v5.2.0]
 
-* **Layout Enhancements**: We do plan to enhance the way sections gets rendered, providing more flexibility in the output, as well as better support for nested sections ([#548](https://github.com/gantry/gantry5/issues/548)).
+* ~~**Layout Enhancements**: We do plan to enhance the way sections gets rendered, providing more flexibility in the output, as well as better support for nested sections ([#548](https://github.com/gantry/gantry5/issues/548)).~ [Implemented with v5.2.0]
 
 * **Import/Export** is something we have planned to have in Gantry 5 since the very beginning. We would like to be able to easily export and import, in a modular way, anything specific to a template: Custom folder, Particles settings, Layouts, etc. ([#218](https://github.com/gantry/gantry5/issues/218), [#339](https://github.com/gantry/gantry5/issues/339))
 
@@ -24,8 +24,10 @@ Features and enhancements that are going to be Gantry specific and will apply to
 
 * **Overrides**: Although Gantry 5 does a fine job at allowing to override pretty much everything, we are still missing some portions that need to be addressed. For instance the `admin` and `gantry` folders ([#263](https://github.com/gantry/gantry5/issues/263)).
 
+* **Extendable YAML/Twig**: It is very easy with Gantry 5 to override `twig` and `yaml` files but extending only portions of a YAML file or inject to blocks of Twigs is not possible. This is why we intend to allow to **extend** YAML files and allow to provide **<filename>-custom.html.twig** ([#904](https://github.com/gantry/gantry5/issues/904))
+
 * **Accessibility**: We want to improve accessibility for Gantry 5 as much as possible. We already started optimizing the admin and we will continue with it. Thanks to RocketTheme user Wesley Derbyshire we have a good list of areas we can focus our attention on
-([#713](https://github.com/gantry/gantry5/issues/713)).
+([#713](https://github.com/gantry/gantry5/issues/713)). [Partly implemented with v5.1.1]
 
 * **Demo**: We feel like presenting a demo of just Hydrogen is not going to ever give justice to Gantry 5 as a whole. For this reason we have plans to create a Demo where anyone can log into the admin and have each their own session, allowing anyone to basically play around without anyone else interfering.  
 
