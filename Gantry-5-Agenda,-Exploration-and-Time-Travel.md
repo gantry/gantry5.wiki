@@ -26,6 +26,8 @@ Features and enhancements that are going to be Gantry specific and will apply to
 
 * **Extendable YAML/Twig**: It is very easy with Gantry 5 to override `twig` and `yaml` files but extending only portions of a YAML file or inject to blocks of Twigs is not possible. This is why we intend to allow to **extend** YAML files and allow to provide **[filename]-custom.html.twig** ([#904](https://github.com/gantry/gantry5/issues/904))
 
+* **Positions Manager**: A Gantry 5 admin view for managing positions with ability to reorder within the same position or between different ones, add / remove, quick enable / disable. This would serve as an alternative for Joomla's already existing Positions assignments but simplified and more UI friendly. It will also help port the Joomla's concept of Positions in platforms where it is limited or non-existent (Grav, Wordpress). ([#1059](https://github.com/gantry/gantry5/issues/1059))
+
 * **Accessibility**: We want to improve accessibility for Gantry 5 as much as possible. We already started optimizing the admin and we will continue with it. Thanks to RocketTheme user Wesley Derbyshire we have a good list of areas we can focus our attention on
 ([#713](https://github.com/gantry/gantry5/issues/713)). [Partly implemented with v5.1.1]
 
