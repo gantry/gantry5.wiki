@@ -1,26 +1,32 @@
-Many of the features that gets requested in the [issue tracker](https://github.com/gantry/gantry5/issues) have been already discussed and / or are planned. Here you can find the public list of what's planned ahead for Gantry 5, with no set ETA. Anything listed below is there because a. we don't feel it's the right time yet to be implemented, b. we want to internally discuss better how to approach it, c. more pressing issues need attention.
+Many of the features that get requested in the [issue tracker](https://github.com/gantry/gantry5/issues) have been discussed already and/or are planned. Here you can find the public list of what's planned ahead for Gantry 5, with no set ETA. Anything listed below is there because 
+
+a. we don't feel it's the right time yet to be implemented, 
+
+b. we want to discuss internally how best to approach it, 
+
+c. more pressing issues need attention.
 
 Either way, this is what we plan to implement, sooner or later. Stay tuned!  
 
 # Common
 
-Features and enhancements that are going to be Gantry specific and will apply to all the platforms compatible.
+Features and enhancements that are going to be Gantry specific and will apply to all compatible platforms.
 
 * **Outlines and Inheritance**: We have plans to improve how an Outline inherits from other Outlines and from the Base. Right now it is not possible to clone Particles from another Outline or even just copy properties from a different Particle in the same Outline. We have plans to improve all of this and make it even easier to build Layout pages ([#303](https://github.com/gantry/gantry5/issues/303), [#340](https://github.com/gantry/gantry5/issues/340), [#361](https://github.com/gantry/gantry5/issues/361), [#575](https://github.com/gantry/gantry5/issues/575))
 
 * **Multi Language** is already working by following the Platform specific standards. With Gantry 5 we would like to take this a step further by implementing a dedicated Language section in the admin. All language strings will be available to be translated to different languages and it will also allow to have Particles translatable. A long discussion has been going on in [#84](https://github.com/gantry/gantry5/issues/84) with a plan of attack (mockup included) at [#84@issuecomment-104453815](https://github.com/gantry/gantry5/issues/84#issuecomment-104453815)
 
-* ~~**Page Settings**: We have discussed to add a new dedicated `Page Settings` section in admin where anything that is going to be global can be adjusted. For example, adding metadata to the `<head>`, loading CSS/JS, global Atoms, anything that is going to be generic for the site will be available in here ([#359](https://github.com/gantry/gantry5/issues/359))~~ [Implemented with v5.2.0]
+* ~~**Page Settings**: We have discussed adding a new dedicated `Page Settings` section in admin where anything that is going to be global can be adjusted. For example, adding metadata to the `<head>`, loading CSS/JS, global Atoms, anything that is going to be generic for the site will be available there ([#359](https://github.com/gantry/gantry5/issues/359))~~ [Implemented with v5.2.0].
 
-* ~~**Sections Layout**: Each Section can already be set to either display as **Fullwidth** or **Boxed**. After many requests we agree that **Fullwidth** can be misleading and we need 2 types of Fullwidth: one where the content is boxed in the grid and one where the content is flushed to the edges. These two new additions will help expand even more the designs and templating with Gantry ([#747](https://github.com/gantry/gantry5/issues/747)).~~ [Implemented with v5.2.0]
+* ~~**Sections Layout**: Each Section at this time can be set to either display as **Fullwidth** or **Boxed**. After many requests, we agree that **Fullwidth** can be misleading and we need two types of Fullwidth: one where the content is boxed in the grid and one where the content is flushed to the edges. These two new additions will increase the designing and templating ability with Gantry ([#747](https://github.com/gantry/gantry5/issues/747)).~~ [Implemented with v5.2.0].
 
-* ~~**Layout Enhancements**: We do plan to enhance the way sections gets rendered, providing more flexibility in the output, as well as better support for nested sections ([#548](https://github.com/gantry/gantry5/issues/548)).~~ [Implemented with v5.2.0]
+* ~~**Layout Enhancements**: We do plan to enhance the way sections are rendered, providing more flexibility in the output, as well as better support for nested sections ([#548](https://github.com/gantry/gantry5/issues/548)).~~ [Implemented with v5.2.0].
 
 * **Import/Export** is something we have planned to have in Gantry 5 since the very beginning. We would like to be able to easily export and import, in a modular way, anything specific to a template: Custom folder, Particles settings, Layouts, etc. ([#218](https://github.com/gantry/gantry5/issues/218), [#339](https://github.com/gantry/gantry5/issues/339))
 
-* **Outlines Improvements**: We would like to extend the way one creates a new Outline by presenting in a modal a set of fields to be compiled such as Title and Preset [#207](https://github.com/gantry/gantry5/issues/207)
+* **Outline Improvements**: We would like to extend the way one creates a new Outline by presenting in a modal a set of fields to be compiled such as Title and Preset [#207](https://github.com/gantry/gantry5/issues/207).
 
-* **Advanced Editor**: Many fields that use textarea could do with a more advanced editor (ala RokPad). We would also like to implement Markdown support right in the editor field itself so that where HTML is required, one could just write the more user-friendly Markdown. ([#236](https://github.com/gantry/gantry5/issues/236))
+* **Advanced Editor**: Many fields that use textarea could do with a more advanced editor (aka RokPad). We would also like to implement Markdown support right in the editor field itself so that where HTML is required, one could just write with the more user-friendly Markdown. ([#236](https://github.com/gantry/gantry5/issues/236))
 
 * **Overrides**: Although Gantry 5 does a fine job at allowing to override pretty much everything, we are still missing some portions that need to be addressed. For instance the `admin` and `gantry` folders ([#263](https://github.com/gantry/gantry5/issues/263)).
 
