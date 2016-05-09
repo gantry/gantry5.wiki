@@ -1,3 +1,5 @@
+(If you approve of my correcting your English, help me with my problem: #1274,)
+
 Many of the features that get requested in the [issue tracker](https://github.com/gantry/gantry5/issues) have been discussed already and/or are planned. Here you can find the public list of what's planned ahead for Gantry 5, with no set ETA. Anything listed below is there because 
 
 a. we don't feel it's the right time yet to be implemented, 
