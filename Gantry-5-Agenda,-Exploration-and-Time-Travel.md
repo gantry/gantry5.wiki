@@ -1,10 +1,11 @@
-Many of the features that get requested in the [issue tracker](https://github.com/gantry/gantry5/issues) have been discussed already and/or are planned. Here you can find the public list of what's planned ahead for Gantry 5, with no set ETA. Anything listed below is there because 
+Many of the features that have been requested in the [issue tracker](https://github.com/gantry/gantry5/issues) have been discussed already and/or are planned for future implementation. Here you can find the public list of what's planned ahead for Gantry 5, with no set ETA. Anything listed below is there because 
 
-a. we don't feel it's the right time yet to be implemented, 
+<ol>
+  <li>a. we don't feel it's the right time yet to be implemented,</li>
+  <li>b. we want to discuss internally how best to approach it,</li>
+  <li>c. more pressing issues need attention.</li>
+</ol>
 
-b. we want to discuss internally how best to approach it, 
-
-c. more pressing issues need attention.
 
 Either way, this is what we plan to implement, sooner or later. Stay tuned!  
 
