@@ -23,7 +23,7 @@ Features and enhancements that are going to be Gantry specific and will apply to
 
 * ~~**Layout Enhancements**: We do plan to enhance the way sections are rendered, providing more flexibility in the output, as well as better support for nested sections ([#548](https://github.com/gantry/gantry5/issues/548)).~~ [Implemented with v5.2.0].
 
-* **Import/Export** is something we have planned to have in Gantry 5 since the very beginning. We would like to be able to easily export and import, in a modular way, anything specific to a template: Custom folder, Particles settings, Layouts, etc. ([#218](https://github.com/gantry/gantry5/issues/218), [#339](https://github.com/gantry/gantry5/issues/339))
+* **Import/Export** is something we have planned to have in Gantry 5 since the very beginning. We would like to be able to easily export and import, in a modular way, anything specific to a template: Custom folder, Particles settings, Layouts, etc. ([#218](https://github.com/gantry/gantry5/issues/218), [#339](https://github.com/gantry/gantry5/issues/339), [#1174](https://github.com/gantry/gantry5/issues/1174))
 
 * ~~**Outline Improvements**: We would like to extend the way one creates a new Outline by presenting in a modal a set of fields to be compiled such as Title and Preset [#207](https://github.com/gantry/gantry5/issues/207).~~ [Implemented with v5.3.0].
 
