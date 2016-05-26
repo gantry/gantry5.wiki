@@ -3,7 +3,7 @@ Many of the features requested in the [issue tracker](https://github.com/gantry/
 Items listed below are there for the following reasons: 
 
 <ol type="a">
-  <li>We don't feel it's the right time yet to be implemented.</li>
+  <li>We don't feel it's the right time to implement the change.</li>
   <li>We want to discuss internally how best to approach it.</li>
   <li>More pressing issues require more urgent attention.</li>
 </ol>
@@ -17,7 +17,7 @@ Features and enhancements that are going to be Gantry specific and will apply to
 
 * **Outlines and Inheritance**: We have plans to improve how an Outline inherits from other Outlines and from the Base. Right now it is not possible to clone Particles from another Outline or even just copy properties from a different Particle in the same Outline. We have plans to improve all of this and make it even easier to build Layout pages ([#303](https://github.com/gantry/gantry5/issues/303), [#340](https://github.com/gantry/gantry5/issues/340), [#361](https://github.com/gantry/gantry5/issues/361), [#575](https://github.com/gantry/gantry5/issues/575))
 
-* **Multi Language** is already working by following the Platform specific standards. With Gantry 5 we would like to take this a step further by implementing a dedicated Language section within the administration controls. All language strings will be available to be translated to different languages and it will also allow Particles to be translatable. A long discussion has been going on in [#84](https://github.com/gantry/gantry5/issues/84) with a plan of attack (mockup included) at [#84@issuecomment-104453815](https://github.com/gantry/gantry5/issues/84#issuecomment-104453815).
+* **Multi Language**: This is already working by following platform-specific standards. With Gantry 5, we would like to take this a step further by implementing a dedicated **Language** section within the administration controls. All language strings will be available to be translated to different languages. It will also allow particles to be translatable. A long discussion has been going on in [#84](https://github.com/gantry/gantry5/issues/84) with a plan of attack (mockup included) at [#84@issuecomment-104453815](https://github.com/gantry/gantry5/issues/84#issuecomment-104453815).
 
 * ~~**Page Settings**: We have discussed adding a new dedicated `Page Settings` section in admin where anything that is going to be global can be adjusted. For example, adding metadata to the `<head>`, loading CSS/JS, global Atoms, anything that is going to be generic for the site will be available there ([#359](https://github.com/gantry/gantry5/issues/359))~~ [Implemented with v5.2.0].
 
@@ -25,7 +25,7 @@ Features and enhancements that are going to be Gantry specific and will apply to
 
 * ~~**Layout Enhancements**: We do plan to enhance the way sections are rendered, providing more flexibility in the output, as well as better support for nested sections ([#548](https://github.com/gantry/gantry5/issues/548)).~~ [Implemented with v5.2.0].
 
-* **Import/Export** is something we have planned to have in Gantry 5 since the very beginning. We would like to be able to easily export and import, in a modular way, anything specific to a template: Custom folder, Particles settings, Layouts, etc. ([#218](https://github.com/gantry/gantry5/issues/218), [#339](https://github.com/gantry/gantry5/issues/339), [#1174](https://github.com/gantry/gantry5/issues/1174))
+* **Import/Export**: This is something we have planned to have in Gantry 5 since the very beginning. We would like to be able to easily export and import, in a modular way, anything specific to a template: Custom folder, Particles settings, Layouts, etc. ([#218](https://github.com/gantry/gantry5/issues/218), [#339](https://github.com/gantry/gantry5/issues/339), [#1174](https://github.com/gantry/gantry5/issues/1174))
 
 * ~~**Outline Improvements**: We would like to extend the way one creates a new Outline by presenting in a modal a set of fields to be compiled such as Title and Preset [#207](https://github.com/gantry/gantry5/issues/207).~~ [Implemented with v5.3.0].
 
