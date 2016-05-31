@@ -27,7 +27,7 @@ Features and enhancements that are going to be Gantry specific and will apply to
 
 * **Import/Export**: This is something we have planned to have in Gantry 5 since the very beginning. We would like to be able to easily export and import, in a modular way, anything specific to a template: Custom folder, Particles settings, Layouts, etc. ([#218](https://github.com/gantry/gantry5/issues/218), [#339](https://github.com/gantry/gantry5/issues/339), [#1174](https://github.com/gantry/gantry5/issues/1174))
 
-* ~~**Outline Improvements**: We would like to extend the way one creates a new Outline by presenting in a modal a set of fields to be compiled such as Title and Preset [#207](https://github.com/gantry/gantry5/issues/207).~~ [Implemented with v5.3.0].
+* ~~**Outline Improvements**: We would like to extend the way one creates a new Outline by presenting in a modal a set of fields to be compiled such as Title and Preset [#207](https://github.com/gantry/gantry5/issues/207).~~ [Implemented with v5.2.18].
 
 * **Advanced Editor**: Many fields that use textarea could do with a more advanced editor (aka RokPad). We would also like to implement Markdown support right in the editor field itself so that where HTML is required, one could just write with the more user-friendly Markdown. ([#236](https://github.com/gantry/gantry5/issues/236))
 
