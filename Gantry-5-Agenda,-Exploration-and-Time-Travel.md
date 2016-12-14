@@ -33,9 +33,9 @@ Features and enhancements that are going to be Gantry specific and will apply to
 
 * **Overrides**: Although Gantry 5 does a fine job at allowing pretty much everything to be overrided, we are still missing some portions that need to be addressed. For instance the `admin` and `gantry` folders ([#263](https://github.com/gantry/gantry5/issues/263)).
 
-* **Extendable YAML/Twig**: It is very easy with Gantry 5 to override `twig` and `yaml` files but extending only portions of a YAML file or to inject into blocks of Twigs is not possible. This is why we intend to allow **extend** YAML files and  provide **[filename]-custom.html.twig** ([#904](https://github.com/gantry/gantry5/issues/904).
+* **Extendable YAML/Twig**: It is very easy with Gantry 5 to override `twig` and `yaml` files but extending only portions of a YAML file or to inject into blocks of Twigs is not possible. This is why we intend to allow **extend** YAML files and  provide **[filename]-custom.html.twig** ([#904](https://github.com/gantry/gantry5/issues/904)).
 
-* **Positions Manager**: A Gantry 5 admin view for managing positions with the ability to reorder within the same position or between different ones, add/remove, quick enable/disable. This would serve as an alternative for Joomla's already existing Position assignments but simplified it and be more UI friendly. It will also help port the Joomla's concept of Positions in platforms where it is limited or non-existent (Grav, Wordpress). ([#1059](https://github.com/gantry/gantry5/issues/1059).
+* ~~**Positions Manager**: A Gantry 5 admin view for managing positions with the ability to reorder within the same position or between different ones, add/remove, quick enable/disable. This would serve as an alternative for Joomla's already existing Position assignments but simplified it and be more UI friendly. It will also help port the Joomla's concept of Positions in platforms where it is limited or non-existent (Grav, Wordpress). ([#1059](https://github.com/gantry/gantry5/issues/1059)).~~ [Implemented with v5.4.0].
 
 * **Accessibility**: We would like to improve the accessibility for Gantry 5 as much as possible. We have started optimizing the admin section and will continue doing so. Thanks to RocketTheme user Wesley Derbyshire we have a good list of areas where we can focus our attention ([#713](https://github.com/gantry/gantry5/issues/713)). [Partly implemented with v5.1.1].
 
@@ -48,7 +48,7 @@ Nothing specific yet.
 Nothing specific yet. 
 
 ## Grav
-The next in line Platform that will join the Gantry 5 family! Stay tuned.
+~~The next in line Platform that will join the Gantry 5 family! Stay tuned.~~ [Implemented with v5.4.0].
 
 
 ***
